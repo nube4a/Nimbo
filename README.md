@@ -10,6 +10,22 @@ Una app para el notch de la Mac, con una nubecita.
 - Tareas (Recordatorios de Apple), una nota de Apple Notas y temporizador.
 - En las Mac sin notch aparece como una pastilla arriba.
 
+## Capturas
+
+| Música en el notch | Tareas |
+| --- | --- |
+| <img src="docs/nimbo-musica.png" alt="Panel de música"> | <img src="docs/nimbo-tareas.png" alt="Panel de tareas"> |
+
+**Pantalla de bloqueo**
+
+<img src="docs/nimbo-bloqueo-fondo.png" alt="Reproductor sobre la pantalla de bloqueo">
+
+**Pantalla completa**
+
+| Carátula | Con letra |
+| --- | --- |
+| <img src="docs/nimbo-bloqueo.png" alt="Carátula a pantalla completa"> | <img src="docs/nimbo-letra.png" alt="Letra a pantalla completa"> |
+
 ## Compilar
 
 Necesita macOS 15 o posterior y las Command Line Tools (`xcode-select --install`).

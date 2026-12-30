@@ -27,4 +27,4 @@ La app no está firmada con una cuenta de desarrollador. Al abrirla, macOS pide 
 
 La ventana sobre la pantalla de bloqueo usa una API privada de macOS (SkyLight). Puede dejar de funcionar con una actualización y no sirve para la App Store.
 
-Proyecto personal de un estudiante de Ingeniería Informática, hecho con ayuda de Claude.
+Proyecto personal hecho por Cris (nube4a), estudiante de Ingeniería Informática.
